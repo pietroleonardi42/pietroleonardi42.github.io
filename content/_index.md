@@ -42,6 +42,7 @@ sections:
           I lead the Young Objects in Dynamical Architectures (YODA) survey, which aims to discover and characterize young planetary systems in or near mean-motion resonances. YODA uses Transit Timing Variations (TTVs) to measure the planets' masses and eccentricities.
 
           As a collaborator of the CHEOPS science team, I work on resonant multi-planet systems and on dynamical effects such as apsidal precession in eccentric hot Jupiters. Measuring apsidal precession lets us probe the planets' internal structure and tidal dissipation. I am PI of the OrbitalWALTZ programme, which is dedicated to this goal.
+          Within the GAPS collaboration, I characterize long-period sub-Neptunes, which are prime targets for atmospheric studies, and measure the masses of planets orbiting young stars. This work combines photometric follow-up with extreme-precision HARPS-N radial-velocity campaigns to understand the composition and early evolution of these planets.
           My earlier work covers tidal orbital decay in close-in planets, methods for detecting exomoons, and joint RV+TTV analyses of multi-planet systems.
 
        
