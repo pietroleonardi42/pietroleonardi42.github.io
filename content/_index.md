@@ -37,13 +37,14 @@ sections:
       subtitle: ''
       text: |-
           <div style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: rgba(0, 0, 0, 0.3); color: white;">
-          Exoplanet research has reshaped our understanding of planetary systems, uncovering a vast diversity in their architectures and evolution. My work centers on the synergy between Radial Velocities (RVs) and Transit Timing Variations (TTVs) to investigate planetary dynamics, mass distributions, and formation pathways.
+          My research focuses on the dynamical architectures of exoplanetary systems, with particular interest in young planets and what they reveal about how planetary systems form and evolve.
 
-          I’ve studied tidal orbital decay in close-in planets, explored methods for detecting exomoons, and performed joint RV+TTV analyses to constrain the orbital configurations of multi-planet systems. To address the challenges of observing young stars, I also apply advanced stellar activity mitigation techniques to extract planetary signals from noisy RV datasets.
+          I lead the Young Objects in Dynamical Architectures (YODA) survey, which aims to discover and characterize young planetary systems in or near mean-motion resonances. YODA uses Transit Timing Variations (TTVs) to measure the planets' masses and eccentricities.
 
-          As a collaborator of the CHEOPS science team, I am currently working on the characterization of resonant multi-planet systems and the study of dynamical phenomena such as apsidal precession in eccentric hot Jupiters to probe their internal structure and tidal dissipation properties (OrbitalWALTZ program, PI: Leonardi, 190 orbits, PR150089).
+          As a collaborator of the CHEOPS science team, I work on resonant multi-planet systems and on dynamical effects such as apsidal precession in eccentric hot Jupiters. Measuring apsidal precession lets us probe the planets' internal structure and tidal dissipation. I am PI of the OrbitalWALTZ programme, which is dedicated to this goal.
+          My earlier work covers tidal orbital decay in close-in planets, methods for detecting exomoons, and joint RV+TTV analyses of multi-planet systems.
 
-          In parallel, within the GAPS collaboration, I focus on characterizing long-period sub-Neptunes, prime targets for atmospheric studies, and on measuring the masses of planets around young stars, combining photometric follow-up with extreme-precision HARPS-N RV campaigns to understand their composition and early evolution.
+       
     design:
       columns: '3'
       css_class: fullwidth-text dark
