@@ -24,7 +24,7 @@ sections:
         color: black
         image:
           # Add your image background to `assets/media/`.
-          filename: amazing.png
+          filename: tumblr_steveRDodd_3.jpg
           filters:
             brightness: 0.3
           size: cover
